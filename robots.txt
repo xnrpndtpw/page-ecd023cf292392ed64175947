@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--bfg-3w2e942z.com/sitemap.xml
